@@ -12,3 +12,4 @@
 ## Commit convention
 - 커밋 규칙은 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#summary)를 기반으로 작성합니다.
 - ex) `feat: add login page`, `chore: install package`
+- [git commit message template](https://github.com/mountain-sailors/stock-battle-front/wiki/Some-Tips#git-commit-message-template) 를 설정하면 헷갈리지 않고 컨벤션에 맞게 커밋 메시지를 작성할 수 있습니다.
